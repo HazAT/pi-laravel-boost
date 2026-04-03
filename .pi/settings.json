@@ -1,0 +1,12 @@
+{
+  "packages": [
+    {
+      "source": "git:github.com/HazAT/pi-laravel-boost",
+      "extensions": [],
+      "skills": []
+    }
+  ],
+  "extensions": [
+    "../pi-extension/index.ts"
+  ]
+}

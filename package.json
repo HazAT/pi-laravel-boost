@@ -1,0 +1,28 @@
+{
+  "name": "pi-laravel-boost",
+  "version": "0.1.0",
+  "description": "Laravel Boost tools for pi - search docs, query databases, inspect schemas, and more without MCP",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "author": "HazAT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HazAT/pi-laravel-boost"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./pi-extension/index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "^0.63.1",
+    "@sinclair/typebox": "^0.34.49"
+  }
+}
